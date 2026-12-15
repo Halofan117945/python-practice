@@ -1,0 +1,12 @@
+--- Welcome to Wendy's ---
+Wendy's Store # 12345
+Server: Chicken
+--------------------------
+ITEM                 PRICE
+burger               10.99
+finish               12.99
+--------------------------
+Subtotal             23.98
+Taxes                 3.12
+Total                27.10
+Thank you for shopping at Wendy's, enjoy.
